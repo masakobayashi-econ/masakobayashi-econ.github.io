@@ -1,0 +1,11 @@
+---
+title: "Masanori (Masa) Kobayashi"
+---
+
+I am a Ph.D. candidate in the Department of Economics at UCLA. My research interests include economic theory, biased information processing, information design, and costly information acquisition.
+
+## Contact
+
+[masakobayashi@g.ucla.edu](mailto:masakobayashi@g.ucla.edu)
+
+<!-- ![](images/placeholder.png){width=220} -->

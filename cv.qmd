@@ -1,0 +1,7 @@
+---
+title: "Curriculum Vitae"
+---
+
+[Download CV as PDF](files/cv.pdf){.cv-download}
+
+Last updated: August 2026

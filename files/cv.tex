@@ -1,0 +1,127 @@
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{noto-serif}
+\usepackage{inconsolata}
+\usepackage{fontawesome}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage[letterpaper,left=15mm,right=15mm,top=16mm,bottom=13mm]{geometry}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\hypersetup{
+  pdftitle={Curriculum Vitae --- Masanori Kobayashi},
+  pdfauthor={Masanori Kobayashi},
+  pdfsubject={Economics Curriculum Vitae}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\pagestyle{plain}
+
+\newlength{\cvlabelwidth}
+\setlength{\cvlabelwidth}{34mm}
+% Replace this placeholder with your personal website URL.
+\newcommand{\personalwebsite}{your-website.example}
+\newcommand{\cvmonthyear}{%
+  \ifcase\month\or January\or February\or March\or April\or May\or June\or
+  July\or August\or September\or October\or November\or December\fi, \the\year}
+\newcommand{\cvdate}[1]{{\small\ttfamily #1}}
+\newcommand{\cvrole}[1]{\textsc{#1}}
+
+\newenvironment{cvsection}[1]
+  {\par\addvspace{0.95em}%
+   \noindent
+   \begin{minipage}[t]{\cvlabelwidth}\bfseries #1\end{minipage}%
+   \begin{minipage}[t]{\dimexpr\textwidth-\cvlabelwidth\relax}\raggedright}
+  {\end{minipage}\par}
+
+\newcommand{\dated}[2]{%
+  \begin{tabular*}{\linewidth}{@{}p{0.76\linewidth}@{\extracolsep{\fill}}r@{}}
+    #1 & \cvdate{#2}
+  \end{tabular*}\par}
+\newcommand{\subline}[1]{\hspace{2em}#1\par}
+
+\begin{document}
+\small
+
+\cvmonthyear
+
+\vspace{1.45em}
+\begin{center}
+  {\Large\bfseries\textsc{Masanori Kobayashi}}\\[1.15em]
+  {\faEnvelopeO\enspace
+   \ttfamily\href{mailto:masakobayashi@g.ucla.edu}{masakobayashi@g.ucla.edu}%
+   \qquad
+   \faExternalLink\enspace
+   \href{https://\personalwebsite}{\personalwebsite}}
+\end{center}
+
+\vspace{2.3em}
+
+\begin{cvsection}{Education}
+  \dated{University of California, Los Angeles}{2023--27 (expected)}
+  \subline{Ph.D. in Economics.}
+  \dated{The University of Tokyo}{2022}
+  \subline{M.A. in Economics.}
+  \dated{The University of Tokyo}{2020}
+  \subline{B.A. in Economics.}
+\end{cvsection}
+
+\begin{cvsection}{Research interests}
+  Microeconomic theory $\cdot$ Information design
+\end{cvsection}
+
+\begin{cvsection}{Working papers}
+  \href{https://doi.org/10.48550/arXiv.2508.12328}%
+       {``Dynamic Non-Bayesian Persuasion''}\par
+  \subline{Submitted. \;|\;
+    \href{https://doi.org/10.48550/arXiv.2508.12328}{arXiv:2508.12328}
+    \;|\;
+    \href{https://\personalwebsite/files/slides/DNBP_Masa_Kobayashi_ASET_HKU_2026.pdf}{Slides}}
+\end{cvsection}
+
+\begin{cvsection}{Presentations}
+  \dated{Asian School in Economic Theory, The University of Hong Kong}{2026}
+  \dated{Southwest Economic Theory Conference, Loyola Marymount University}{2026}
+  \dated{Microeconomics Workshop, The University of Tokyo}{2022, 2021}
+\end{cvsection}
+\begin{cvsection}{Honors \& funding}
+  \dated{The Nakajima Foundation Scholarship}{2023--present}
+  \dated{Research Fellowship for Young Scientists (DC1),
+    Japan Society for the Promotion of Science (JSPS)}{2022--23}
+  \dated{Grant-in-Aid for JSPS Fellows (KAKENHI), JSPS}{2022--23}
+  \dated{World-leading Innovative Graduate Study of Advanced Economics,
+    The University of Tokyo}{2021--23}
+\end{cvsection}
+
+\begin{cvsection}{Refereeing}
+  \emph{Journal of Mathematical Economics}
+\end{cvsection}
+
+\begin{cvsection}{Experience}
+  \dated{TA for Bernardo S. Silveira, UCLA, ECON 101 Microeconomic Theory}{Spring 2026}
+  \dated{TA for Alexander Bloedel, UCLA, ECON 106D Designed Markets}{Winter 2025, 2026}
+  \dated{TA for Moritz Meyer-ter-Vehn, UCLA, ECON 106I Organization of Firms}{Fall 2025}
+  \dated{TA for Chris Surro, UCLA, ECON 11 Microeconomic Theory}{Spring 2025}
+  \dated{TA for Maurizio Mazzocco, UCLA, ECON 11 Microeconomic Theory}{Fall 2024}
+  \dated{RA for The University of Tokyo Market Design Center}{2020--2023}
+  \subline{Supervisor: Fuhito Kojima}
+  \dated{TA for Fuhito Kojima, UTokyo, Microeconomics II (graduate)}{2022--23}
+  \dated{TA for Yasutora Watanabe, UTokyo, Modern Economic Theory}{2020--23}
+  \dated{TA for Michihiro Kandori, UTokyo, Game Theory}{2021--22}
+  \dated{TA for Daisuke Oyama, UTokyo, Game Theory}{2020--21}
+  \dated{TA for Hitoshi Matsushima, UTokyo, Mechanism Design (graduate)}{2020--21}
+  \dated{RA for Yasutora Watanabe}{Oct.--Dec. 2020}
+  \dated{RA for Daisuke Oyama}{Feb.--Mar. 2020}
+  \dated{RA at Center for Research and Education in Program Evaluation, UTokyo}{2018--20}
+  \dated{Research Experience Program, International Institute for Applied Systems Analysis}{Aug.--Sep. 2018}
+\end{cvsection}
+
+\begin{cvsection}{Languages}
+  Japanese (native) $\cdot$ English (fluent)
+\end{cvsection}
+
+\end{document}

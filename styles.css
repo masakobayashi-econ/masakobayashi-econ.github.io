@@ -1,0 +1,31 @@
+:root {
+  --site-content-width: 860px;
+}
+
+main.content {
+  max-width: var(--site-content-width);
+}
+
+.navbar-title {
+  font-weight: 600;
+}
+
+.cv-download {
+  display: inline-block;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 0.3rem;
+  text-decoration: none;
+}
+
+.cv-download:hover,
+.cv-download:focus {
+  text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+  main.content {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+}

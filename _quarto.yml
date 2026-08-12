@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Masanori (Masa) Kobayashi"
+  description: "Masanori Kobayashi — Ph.D. candidate in Economics at UCLA."
+  search: false
+  open-graph: true
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: envelope
+        href: mailto:masakobayashi@g.ucla.edu
+        aria-label: Email
+  page-footer:
+    center: "© 2026 Masanori Kobayashi"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
