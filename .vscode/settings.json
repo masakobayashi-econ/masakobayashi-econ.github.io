@@ -1,0 +1,24 @@
+{
+  "latex-workshop.latex.outDir": "%WORKSPACE_FOLDER%/.latex-build",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "build-cv",
+      "command": "%WORKSPACE_FOLDER%/scripts/build-cv.sh",
+      "args": [
+        "%DOC%"
+      ],
+      "env": {}
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "Build CV (LuaLaTeX)",
+      "tools": [
+        "build-cv"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipe.default": "first",
+  "latex-workshop.view.pdf.viewer": "tab"
+}
+
