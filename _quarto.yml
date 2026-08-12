@@ -4,6 +4,7 @@ project:
 
 website:
   title: "Masanori (Masa) Kobayashi"
+  site-url: "https://masakobayashi-econ.github.io"
   description: "Masanori Kobayashi — Ph.D. candidate in Economics at UCLA."
   search: false
   open-graph: true
@@ -27,4 +28,3 @@ format:
     theme: cosmo
     css: styles.css
     toc: false
-    link-external-newwindow: true
