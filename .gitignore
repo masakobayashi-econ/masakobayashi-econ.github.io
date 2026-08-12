@@ -1,5 +1,5 @@
 .DS_Store
-.quarto/
+/.quarto/
 _site/
 .latex-build/
 tmp/

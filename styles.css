@@ -10,6 +10,25 @@ main.content {
   font-weight: 600;
 }
 
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  align-items: start;
+  gap: 2.5rem;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.4rem;
+}
+
+.profile-photo p {
+  margin: 0;
+}
+
 .cv-download {
   display: inline-block;
   padding: 0.55rem 0.9rem;
@@ -27,5 +46,16 @@ main.content {
   main.content {
     padding-left: 0.25rem;
     padding-right: 0.25rem;
+  }
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .profile-photo {
+    grid-row: 1;
+    max-width: 220px;
+    margin: 0 auto;
   }
 }
