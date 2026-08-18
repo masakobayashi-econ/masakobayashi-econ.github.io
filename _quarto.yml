@@ -29,3 +29,6 @@ format:
     theme: cosmo
     css: styles.css
     toc: false
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="f312VAHRjG5sl2FOfblBDdd6-Ve4Bmo9vPnxpc0GATo">
