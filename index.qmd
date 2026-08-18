@@ -1,5 +1,6 @@
 ---
 title: "Masanori (Masa) Kobayashi"
+description: "Masanori Kobayashi is a Ph.D. candidate in Economics at UCLA specializing in economic theory, information design, and information acquisition."
 ---
 
 ::: {.profile-layout}

@@ -7,7 +7,7 @@ bibliography: references.bib
 
 ### [Dynamic Non-Bayesian Persuasion](https://doi.org/10.48550/arXiv.2508.12328)
 
-**Status:** Submitted  
+**Status:** **Revise and Resubmit** at *Theoretical Economics*   
 **Links:** [Paper (arXiv)](https://doi.org/10.48550/arXiv.2508.12328) · [Slides](files/slides/DNBP_Masa_Kobayashi_ASET_HKU_2026.pdf)
 
 If a sender in a persuasion game can use a sequence of experiments rather than a single experiment, does this change the sender's value? We show, within a large class of non-Bayesian updating rules, divisibility, introduced in @cripps2018divisible, exactly characterizes the receiver's updating rules under which the sender is indifferent between static and dynamic persuasion in any environment. Consequently, restricting attention to static persuasion is without loss precisely under divisible updating rules.
